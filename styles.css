@@ -8,7 +8,7 @@
   --line:#dfe5e9;
   --paper:#fff;
   --soft:#f4f7f8;
-  --header-height:72px;
+  --header-height:60px;
   --max:944px;
   --wide-max:1120px;
   --content-max:784px;
@@ -40,7 +40,7 @@ a { color:inherit; overflow-wrap:anywhere; }
 #primary-nav > a.active::after { background:var(--blue); }
 .menu-toggle { display:none; border:0; background:none; padding:8px; }
 .menu-toggle span { display:block; width:25px; height:2px; margin:5px; background:var(--navy); transition:.2s; }
-.hero { width:100%; min-height:0; margin:15px auto 0; position:relative; isolation:isolate; display:grid; place-items:center; color:white; text-align:center; background:var(--blue); border:0; }
+.hero { width:100%; min-height:0; margin:0 auto; position:relative; isolation:isolate; display:grid; place-items:center; color:white; text-align:center; background:var(--blue); border:0; }
 .hero::before { content:none; }
 .hero-content { width:94%; max-width:var(--wide-max); padding:22px 0; text-shadow:none; }
 .hero h1 { font-size:clamp(1.5rem,2.3vw,2.375rem); line-height:1.2; text-wrap:balance; }
@@ -290,7 +290,6 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
     --news-inset:36px;
     --menu-gap:clamp(14px,calc((50vw - var(--wide-max) / 2 - 59px + var(--news-inset)) / 4),30px);
   }
-  .hero { margin-top:9px; }
   .home-content {
     width:92%;
     margin-top:30px;
@@ -323,7 +322,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   #primary-nav { margin-right:-15px; }
 }
 @media (max-width:1152px) {
-  :root { --header-height:66px; }
+  :root { --header-height:60px; }
   .brand-group { gap:10.5px; }
   .arc-brand { width:100px; }
   .technion-brand { width:172px; }
