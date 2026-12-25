@@ -288,25 +288,6 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
 .news-archive-list h2 a { color:var(--navy); text-decoration:none; }
 .news-archive-list h2 a:hover { color:var(--blue); text-decoration:underline; text-underline-offset:4px; }
 @media (min-width:1440px) {
-  /* The content grows with the window; the menu starts in line with News and aims to end 50px from the edge. */
-  :root {
-    --wide-max:clamp(1240px,calc(100vw - 300px),1480px);
-    --news-width:300px;
-    --news-inset:36px;
-    --menu-gap:clamp(14px,calc((50vw - var(--wide-max) / 2 - 59px + var(--news-inset)) / 4),30px);
-  }
-  .home-content {
-    width:92%;
-    margin-top:30px;
-    grid-template-columns:minmax(0,1fr) var(--news-width);
-    column-gap:calc(var(--wide-max) * .115 - var(--news-inset));
-    padding-right:var(--news-inset);
-  }
-  .about .section-heading { margin-bottom:13.5px; }
-  .section-copy p { margin-block:12px; }
-  .news-module-header { margin-bottom:13.5px; }
-  .news-module .news-module-list li { padding-bottom:10px; }
-  .news-module .news-module-list li:not(:last-child) { margin-bottom:10px; }
   .research-content,.research-shell,.people-shell { width:92%; }
   .research-directions-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:clamp(1.125rem,2vw,1.688rem); }
   .team-directory { grid-template-columns:minmax(0,1.08fr) minmax(0,1.65fr) minmax(0,.85fr); padding-block:1.5rem 1.688rem; }
@@ -314,18 +295,35 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   .team-director-portrait { margin-bottom:0; }
   .team-entry { padding-block:.75rem; }
 }
-@media (min-width:1440px) {
-  .nav-wrap { padding-left:24px; }
+/* Desktop: margins, About Us, the space in the middle and News keep the same proportions at every window width.
+   The menu starts in line with News; its gaps take up the change in width. */
+@media (min-width:1153px) {
+  :root {
+    --wide-max:min(82.4vw,1560px);
+    --news-width:clamp(270px,17.65vw,330px);
+    --news-inset:min(2.1vw,40px);
+    --menu-font:clamp(15px,1.2vw,16px);
+    --menu-gap:clamp(12px,calc((50vw - var(--wide-max) / 2 + var(--news-inset) + var(--news-width) - 19.4 * var(--menu-font) - 48px) / 4),30px);
+  }
+  .nav-wrap { padding-left:clamp(16px,1.4vw,28px); }
   #primary-nav { position:absolute; left:calc(50% + var(--wide-max) / 2 - var(--news-width) - var(--news-inset)); margin-right:0; gap:var(--menu-gap); }
-  #primary-nav > a { padding:0; }
-  .carousel-slide img { aspect-ratio:2/1; }
-  .home-main-column,.home-gallery { max-width:780px; }
+  #primary-nav > a { padding:0; font-size:var(--menu-font); }
   #primary-nav > a::after { left:0; right:0; }
   #primary-nav > a:hover { background:none; }
-}
-@media (min-width:1153px) and (max-width:1439px) {
-  .nav-wrap { padding:0 40px 0 24px; }
-  #primary-nav { margin-right:-15px; }
+  .home-content {
+    width:var(--wide-max);
+    margin-top:30px;
+    padding-right:var(--news-inset);
+    grid-template-columns:calc(var(--wide-max) * .557) var(--news-width);
+    column-gap:0;
+    justify-content:space-between;
+  }
+  .about .section-heading { margin-bottom:13.5px; }
+  .section-copy p { margin-block:12px; }
+  .news-module-header { margin-bottom:13.5px; }
+  .news-module .news-module-list li { padding-bottom:10px; }
+  .news-module .news-module-list li:not(:last-child) { margin-bottom:10px; }
+  .carousel-slide img { aspect-ratio:2/1; }
 }
 @media (max-width:1152px) {
   :root { --header-height:80px; }
