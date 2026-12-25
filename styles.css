@@ -82,7 +82,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
 .news-meta-row time { color:var(--muted); font:600 .875rem/1.2 "DM Sans",Arial,sans-serif; }
 .news-tag { color:var(--blue); font:500 .8125rem/1.4 "DM Sans",Arial,sans-serif; }
 /* One news item: date over type in a narrow left column, title beside them. */
-.news-module-list li,.news-archive-list li { --news-line:1.3125rem; display:grid; grid-template-columns:4rem minmax(0,1fr); column-gap:12px; align-items:first baseline; text-align:left; }
+.news-module-list li,.news-archive-list li { --news-line:1.3125rem; display:grid; grid-template-columns:64px minmax(0,1fr); column-gap:10px; align-items:first baseline; text-align:left; }
 .news-title { grid-column:2; grid-row:1; }
 .news-meta { grid-column:1; grid-row:1; color:var(--muted); font:400 .75rem/var(--news-line) "DM Sans",Arial,sans-serif; white-space:nowrap; }
 .news-meta time,.news-meta .news-tag { display:block; }
@@ -300,7 +300,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
 @media (min-width:1153px) {
   :root {
     --wide-max:min(82.4vw,1560px);
-    --news-width:clamp(290px,20.7vw,330px);
+    --news-width:clamp(326px,22vw,345px);
     --news-inset:min(2.1vw,40px);
     --menu-font:clamp(15px,1.2vw,16px);
     --menu-gap:clamp(12px,calc((50vw - var(--wide-max) / 2 + var(--news-inset) + var(--news-width) - 19.4 * var(--menu-font) - 48px) / 4),30px);
@@ -321,6 +321,8 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   .about .section-heading { margin-bottom:13.5px; }
   .section-copy p { margin-block:12px; }
   .news-module-header { margin-bottom:13.5px; }
+  /* Titles fill the column to the end of "See All News". The size follows the column's width, so lines break the same way at every window size, without wide gaps between words. */
+  .news-module .news-title { font-size:calc((var(--news-width) - 74px) / 19.35); text-align:justify; }
   .carousel-slide img { aspect-ratio:2/1; }
 }
 @media (max-width:1152px) {
