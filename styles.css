@@ -42,11 +42,10 @@ a { color:inherit; overflow-wrap:anywhere; }
 .menu-toggle span { display:block; width:25px; height:2px; margin:5px; background:var(--navy); transition:.2s; }
 .hero { width:100%; min-height:0; margin:15px auto 0; position:relative; isolation:isolate; display:grid; place-items:center; color:white; text-align:center; background:var(--blue); border:0; }
 .hero::before { content:none; }
-.hero-content { width:94%; max-width:var(--wide-max); padding:15px 0; text-shadow:none; }
+.hero-content { width:94%; max-width:var(--wide-max); padding:22px 0; text-shadow:none; }
+.hero h1 { font-size:clamp(1.5rem,2.3vw,2.375rem); line-height:1.2; text-wrap:balance; }
 h1,h2,h3 { font-family:"Libre Franklin",Arial,sans-serif; }
 h1 { font-size:3.565rem; line-height:1; letter-spacing:0; margin:0; }
-.hero-rule { display:block; width:96px; height:3px; margin:10px auto 11px; background:var(--accent); }
-.hero-subtitle { margin:0; color:rgba(255,255,255,.92); font-size:1.147rem; letter-spacing:0; }
 .home-content { width:94%; max-width:var(--wide-max); margin:42px auto 0; display:grid; grid-template-columns:minmax(0,1fr) 260px; grid-template-rows:auto 1fr; gap:39px clamp(2.625rem,7.2vw,7.5rem); align-items:start; }
 .home-main-column { grid-column:1; width:100%; min-width:0; }
 .section { padding:63px 18px; }
@@ -292,8 +291,6 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
     --menu-gap:clamp(14px,calc((50vw - var(--wide-max) / 2 - 59px + var(--news-inset)) / 4),30px);
   }
   .hero { margin-top:9px; }
-  .hero-content { padding-block:9px; }
-  .hero-rule { margin-block:9px 8px; }
   .home-content {
     width:92%;
     margin-top:30px;
@@ -347,7 +344,6 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   h1 { font-size:2.79rem; }
   h2 { font-size:1.48rem; }
   .hero { width:100%; min-height:0; aspect-ratio:auto; }
-  .hero-subtitle { font-size:.975rem; }
   .home-content { width:90%; grid-template-columns:minmax(0,1fr); grid-template-rows:none; gap:25.5px; }
   .section { padding:46px 15px; }
   .home-main-column .section { padding-left:0; padding-right:0; }
