@@ -129,7 +129,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   padding-bottom:.9rem;
   border-bottom:1px solid var(--line);
 }
-.publication-years label { margin-right:.5rem; color:var(--navy); font-weight:700; }
+.publication-years label { font-size:.875rem; margin-right:.5rem; color:var(--navy); font-weight:700; }
 .publication-years select,.publication-expand-all {
   min-height:2.75rem;
   padding:0 .6rem;
@@ -138,6 +138,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   background:var(--soft);
   color:var(--blue);
   font:inherit;
+  font-size:.875rem;
   font-weight:700;
   cursor:pointer;
 }
@@ -145,7 +146,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
 .publication-years select:hover { border-color:var(--blue); }
 .publication-expand-all:hover { border-color:var(--navy); background:var(--navy); color:white; }
 .publication-list { display:grid; gap:0; }
-.publication-year-group { display:grid; grid-template-columns:84px minmax(0,1fr); column-gap:22.5px; align-items:start; }
+.publication-year-group { display:grid; grid-template-columns:104px minmax(0,1fr); column-gap:24px; align-items:start; }
 .publication-year-group + .publication-year-group { margin-top:16.5px; padding-top:16.5px; border-top:1px solid var(--line); }
 .publication-section .publication-year { color:#287aab; font:700 2.035rem/1 "DM Sans",Arial,sans-serif; letter-spacing:0; scroll-margin-top:1rem; }
 .publication-year-toggle {
@@ -193,6 +194,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   border:1px solid var(--blue);
   border-radius:4px;
   color:var(--blue);
+  font-size:.875rem;
   font-weight:700;
 }
 .research-card .research-read-more:hover { background:var(--blue); color:white; }
@@ -216,8 +218,9 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
 .team-profile-links a {
   display:inline-flex;
   align-items:center;
-  min-height:2.75rem;
+  min-height:2.25rem;
   color:var(--blue);
+  font-size:.875rem;
   font-weight:600;
   text-decoration:underline;
   text-underline-offset:4px;
