@@ -72,7 +72,6 @@
         <aside class="news-module" aria-labelledby="news-module-title">
           <div class="news-module-header">
             <h2 id="news-module-title">News</h2>
-            <a class="news-module-more" href="news/index.html">See All News</a>
           </div>
           {% assign articles = site.articles | sort: "date" | reverse %}
           <ol class="news-module-list">
@@ -80,6 +79,7 @@
               {% include article-list-item.html article=article heading="h3" %}
             {% endfor %}
           </ol>
+          <a class="news-module-more" href="news/index.html">See All News</a>
         </aside>
 
         <section class="home-gallery" aria-label="ARC Lab gallery">
