@@ -315,6 +315,8 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   #primary-nav > a { padding:0; font-size:var(--menu-font); }
   #primary-nav > a::after { left:0; right:0; }
   #primary-nav > a:hover { background:none; }
+  /* Same box as the content below, so the title is centred between About Us and News. */
+  .hero-content { width:var(--wide-max); padding-right:var(--news-inset); }
   .home-content {
     width:var(--wide-max);
     margin-top:30px;
