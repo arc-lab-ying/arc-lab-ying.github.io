@@ -92,7 +92,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
 .carousel-frame { grid-column:1; width:100%; min-width:0; }
 .carousel-slide { display:none; margin:0; opacity:0; pointer-events:none; }
 .carousel-slide.active { display:block; opacity:1; pointer-events:auto; }
-.carousel-slide img { display:block; width:100%; aspect-ratio:5/2; height:auto; object-fit:cover; object-position:center 70%; background:#eef3f6; border:1px solid var(--line); }
+.carousel-slide img { display:block; width:100%; aspect-ratio:14/5; height:auto; object-fit:cover; background:#eef3f6; border:1px solid var(--line); }
 .carousel-captions { margin-top:10.5px; }
 .carousel-caption { display:none; margin:0; padding:0 13.5px; color:var(--navy); font:600 .9375rem/1.35 "DM Sans",Arial,sans-serif; text-align:center; background:none; }
 .carousel-caption.active { display:block; }
