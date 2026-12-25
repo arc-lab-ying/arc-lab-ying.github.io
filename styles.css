@@ -306,7 +306,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   :root {
     --wide-max:min(82.4vw,1560px);
     --news-width:clamp(326px,22vw,345px);
-    --news-inset:min(2.1vw,40px);
+    --news-inset:min(1.05vw,20px);
     --menu-font:clamp(15px,1.2vw,16px);
     --menu-gap:clamp(12px,calc((50vw - var(--wide-max) / 2 + var(--news-inset) + var(--news-width) - 19.4 * var(--menu-font) - 48px) / 4),30px);
   }
@@ -315,12 +315,11 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   #primary-nav > a { padding:0; font-size:var(--menu-font); }
   #primary-nav > a::after { left:0; right:0; }
   #primary-nav > a:hover { background:none; }
-  /* Same box as the content below, so the title is centred between About Us and News. */
-  .hero-content { width:var(--wide-max); padding-right:var(--news-inset); }
   .home-content {
     width:var(--wide-max);
     margin-top:30px;
-    padding-right:var(--news-inset);
+    /* The same on both sides, so the band title is centred on the band and over the content alike. */
+    padding-inline:var(--news-inset);
     grid-template-columns:calc(var(--wide-max) * .557) var(--news-width);
     column-gap:0;
     justify-content:space-between;
