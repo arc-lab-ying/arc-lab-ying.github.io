@@ -8,7 +8,7 @@
   --line:#dfe5e9;
   --paper:#fff;
   --soft:#f4f7f8;
-  --header-height:76px;
+  --header-height:84px;
   --max:944px;
   --wide-max:1120px;
   --content-max:784px;
@@ -64,10 +64,11 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
 .about .section-copy p:first-child { line-height:1.68; }
 .section-copy strong { color:var(--navy); font-weight:700; }
 .section-copy .affiliation { margin-bottom:0; padding-bottom:22.5px; border-bottom:1px solid var(--line); font-size:15px; }
-.about-focus { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px 40px; margin-top:20px; }
-.about-focus > div { padding-top:14px; border-top:2px solid var(--blue); }
-.about-focus h3 { margin:0 0 6px; color:var(--navy); font:700 1.125rem/1.35 "DM Sans",Arial,sans-serif; }
-.section-copy .about-focus p { margin:0; }
+.about .section-copy p,.about-focus li { text-align:justify; hyphens:auto; }
+.about-focus { margin:12px 0 0; padding-left:22px; color:#404040; font:16px/1.58 "Lora","Times New Roman",serif; }
+.about-focus li { padding-left:4px; }
+.about-focus li + li { margin-top:8px; }
+.about-focus li::marker { color:var(--blue); }
 .section-copy .about-more { margin-bottom:0; font:600 1rem/1.5 "DM Sans",Arial,sans-serif; }
 .about-more a:hover { text-decoration:underline; text-underline-offset:4px; }
 .section-copy a { color:var(--blue); text-decoration:none; }
@@ -314,6 +315,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   #primary-nav { position:absolute; left:calc(50% + var(--wide-max) / 2 - var(--news-width) - var(--news-inset)); margin-right:0; gap:var(--menu-gap); }
   #primary-nav > a { padding:0; }
   .carousel-slide img { aspect-ratio:2/1; }
+  .home-main-column,.home-gallery { max-width:780px; }
   #primary-nav > a::after { left:0; right:0; }
   #primary-nav > a:hover { background:none; }
 }
@@ -322,7 +324,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   #primary-nav { margin-right:-15px; }
 }
 @media (max-width:1152px) {
-  :root { --header-height:72px; }
+  :root { --header-height:80px; }
   .brand-group { gap:10.5px; }
   .arc-brand { width:100px; }
   .technion-brand { width:172px; }
@@ -367,7 +369,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   .team-director-portrait { margin-bottom:0; }
 }
 @media (max-width:720px) {
-  .about-focus { grid-template-columns:minmax(0,1fr); }
+  .about .section-copy p,.about-focus li { text-align:left; hyphens:manual; }
   .research-directions-grid { grid-template-columns:minmax(0,1fr); }
 }
 @media (max-width:560px) {
