@@ -1,6 +1,4 @@
 <li>
-  <div class="news-meta-row">
-    {% include article-meta.html article=include.article %}
-  </div>
-  <{{ include.heading }}><a href="{{ include.article.url | relative_url }}">{{ include.article.title | escape }}</a></{{ include.heading }}>
+  <{{ include.heading }} class="news-title"><a href="{{ include.article.url | relative_url }}">{{ include.article.title | escape }}</a></{{ include.heading }}>
+  <span class="news-meta"><time datetime="{{ include.article.date | date: "%Y-%m" }}">{{ include.article.date | date: "%b %Y" }}</time><span class="news-tag">{{ include.article.category | escape }}</span></span>
 </li>

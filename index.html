@@ -76,7 +76,7 @@
           </div>
           {% assign articles = site.articles | sort: "date" | reverse %}
           <ol class="news-module-list">
-            {% for article in articles limit: 5 %}
+            {% for article in articles limit: 8 %}
               {% include article-list-item.html article=article heading="h3" %}
             {% endfor %}
           </ol>
