@@ -8,7 +8,7 @@
   --line:#dfe5e9;
   --paper:#fff;
   --soft:#f4f7f8;
-  --header-height:60px;
+  --header-height:76px;
   --max:944px;
   --wide-max:1120px;
   --content-max:784px;
@@ -322,7 +322,7 @@ h2 { margin:0; color:var(--navy); font-size:1.739rem; letter-spacing:0; line-hei
   #primary-nav { margin-right:-15px; }
 }
 @media (max-width:1152px) {
-  :root { --header-height:60px; }
+  :root { --header-height:72px; }
   .brand-group { gap:10.5px; }
   .arc-brand { width:100px; }
   .technion-brand { width:172px; }
